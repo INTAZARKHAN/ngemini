@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "title": "Gemini 1.5 Overview",
+    "summary": "An advanced multimodal AI model capable of understanding text, image, audio, and video inputs.",
+    "category": "AI Model",
+    "tags": ["gemini", "ai", "multimodal"],
+    "content": "Gemini 1.5 is Google's latest generation AI model built to reason across multiple data types and handle complex context seamlessly."
+  },
+  {
+    "id": "2",
+    "title": "Using Gemini for Research",
+    "summary": "Learn how Gemini can enhance academic and scientific exploration with multimodal data analysis.",
+    "category": "Research",
+    "tags": ["education", "science", "ai research"],
+    "content": "Researchers can leverage Gemini to process and analyze research papers, graphs, and datasets simultaneously, improving insight extraction."
+  },
+  {
+    "id": "3",
+    "title": "Prompt Design in Gemini",
+    "summary": "Effective prompt patterns that improve Gemini model performance and reliability.",
+    "category": "Development",
+    "tags": ["prompt", "best practices", "developers"],
+    "content": "This guide explains how prompt structure impacts output accuracy and consistency in Gemini models."
+  },
+  {
+    "id": "4",
+    "title": "Ethical Use of AI Models",
+    "summary": "Guidelines to ensure responsible development and deployment of AI systems.",
+    "category": "Ethics",
+    "tags": ["ethics", "ai safety", "policy"],
+    "content": "Responsible AI use requires careful attention to fairness, transparency, and bias reduction. Gemini follows core AI responsibility principles."
+  },
+  {
+    "id": "5",
+    "title": "Integrating Gemini in Web Apps",
+    "summary": "Learn how to connect Gemini's APIs in modern web apps with TypeScript and Next.js.",
+    "category": "Integration",
+    "tags": ["web", "nextjs", "api", "typescript"],
+    "content": "Developers can integrate Gemini's API into Next.js projects using simple fetch calls and secure API routes for dynamic data."
+  }
+]
